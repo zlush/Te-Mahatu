@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Te Mahatu - Dona Impacto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Quicksand', 'sans-serif'],
+            },
+            colors: {
+              ocean: {
+                night: '#0B1320', // Background principal
+                deep: '#0F1F2E',  // Secciones alternas
+              },
+              brand: {
+                teal: '#1FB6A6',    // Mar / Enlaces
+                seafoam: '#7FE3D6', // Hover suave
+                sand: '#E8D9B5',    // Detalles
+                coral: '#FF6B5A',   // CTA Principal
+                coralDark: '#E85A4B', // CTA Hover
+              },
+              text: {
+                main: '#FFFFFF',
+                soft: '#C9D3E0',
+                border: '#233244'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+      /* Custom scrollbar for dark theme */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0B1320; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #233244; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #1FB6A6; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-ocean-night text-text-main font-sans antialiased selection:bg-brand-teal selection:text-ocean-night">
+    <div id="root"></div>
+  </body>
+</html>
